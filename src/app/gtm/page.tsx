@@ -58,7 +58,7 @@ export default function GtmPage() {
       <style>{`body{background:#0a0a0a}`}</style>
 
       <header className="fixed inset-x-0 top-0 z-20 border-b border-white/[0.06] bg-[#0a0a0a]/80 backdrop-blur-md">
-        <div className="flex h-16 items-center justify-between px-6 md:pr-12 md:pl-[12%]">
+        <div className={`${wrap} flex h-16 items-center justify-between`}>
           <a href="#main" aria-label="Exalt Studio home"><Wordmark className="h-[18px] w-auto" /></a>
           <a href="#contact" className="border-b border-white/40 pb-0.5 text-[13px] hover:border-white">
             <span className="hidden sm:inline">{CTA}</span>
