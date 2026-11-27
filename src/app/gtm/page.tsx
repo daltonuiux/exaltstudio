@@ -127,7 +127,7 @@ export default function GtmPage() {
             {[
               ["Custom", "Designed and engineered for your business, never a template"],
               [proof.raised, "Raised by our clients, from Anthropic, Y Combinator and others"],
-              [proof.teams, "B2B software companies we have designed and built for"],
+              [proof.clients, "Clients we have worked with"],
             ].map(([v, l]) => (
               <div key={v} className="border-t border-white/10 pt-6">
                 <dt className={`${pixel.className} text-[36px] leading-none`}>{v}</dt>

@@ -8,6 +8,6 @@ export const contact = { email: siteConfig.email, booking: siteConfig.bookingUrl
 
 export const proof = {
   raised: "$15m+",
-  /** Client wordmarks on the live site. */
-  teams: `${clientLogos.length}+`,
+  /** Clients worked with, per Luke (Nov 2026). */
+  clients: "30+",
 } as const;
