@@ -1,7 +1,7 @@
 /**
  * One illustrative prospect, followed through every stage of the system so
  * the hero and "How it works" tell the same story. Fictional company, clearly
- * labelled as an example on the page — not client data, not a result.
+ * labelled as an example on the page: not client data, not a result.
  */
 export const example = {
   company: "Arden Freight",

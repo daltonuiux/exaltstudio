@@ -17,9 +17,9 @@ import "./gtm.css";
  * and not indexed while it's under review.
  */
 export const metadata: Metadata = {
-  title: { absolute: "Exalt Studio — Bespoke revenue intelligence systems" },
+  title: { absolute: "Exalt Studio | Bespoke revenue intelligence systems" },
   description:
-    "We design, build and implement a custom prospecting system around how your business sells — finding the right companies, spotting buying signals and delivering qualified opportunities into your CRM.",
+    "We design, build and implement a custom prospecting system around how your business sells, finding the right companies, spotting buying signals and delivering qualified opportunities into your CRM.",
   alternates: { canonical: "/gtm" },
   robots: { index: false, follow: false },
 };
@@ -40,7 +40,7 @@ const integrations = ["HubSpot", "Clay", "Instantly", "Smartlead", "lemlist", "H
 function Head({ n, label, id, children }: { n: string; label: string; id: string; children: React.ReactNode }) {
   return (
     <div className="grid gap-6 md:grid-cols-12">
-      <Label className="md:col-span-3 md:pt-3">{n} — {label}</Label>
+      <Label className="md:col-span-3 md:pt-3">{n} / {label}</Label>
       <Display id={id} className="text-[clamp(2rem,3.8vw,3.6rem)] md:col-span-9">{children}</Display>
     </div>
   );
@@ -119,9 +119,9 @@ export default function GtmPage() {
         <section aria-label="Why Exalt" className={`${wrap} border-t border-white/[0.07] py-20`}>
           <dl className="grid gap-10 md:ml-[25%] md:grid-cols-3">
             {[
-              ["Custom", "Designed and engineered for your business — never a template"],
+              ["Custom", "Designed and engineered for your business, never a template"],
               [proof.raised, "Raised by our clients, from Anthropic, Y Combinator and others"],
-              [proof.scout, "Embedded inside a venture-backed AI product team"],
+              [proof.teams, "B2B software companies we have designed and built for"],
             ].map(([v, l]) => (
               <div key={v} className="border-t border-white/10 pt-6">
                 <dt className={`${pixel.className} text-[36px] leading-none`}>{v}</dt>

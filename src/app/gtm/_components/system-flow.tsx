@@ -102,12 +102,12 @@ function Panel({ step }: { step: number }) {
             <span className={`${mono} text-white/45`}>Delivered · HubSpot</span>
             <span className={`${mono} text-white/45`}>Awaiting review</span>
           </div>
-          <Row><span className="text-white/60">Deal stage</span><span>New — signal-sourced</span></Row>
+          <Row><span className="text-white/60">Deal stage</span><span>New, signal-sourced</span></Row>
           <Row><span className="text-white/60">Owner</span><span>Assigned by territory</span></Row>
           <div className="mt-2 border-t border-white/[0.07] pt-4">
             <p className={`${mono} text-white/40`}>Prepared opening</p>
             <p className="mt-3 text-[15px] leading-[1.6] text-white/80">
-              “Saw you’re building out the SDR team in Manchester — when outbound scales that quickly, the hard part is
+              “Saw you’re building out the SDR team in Manchester. When outbound scales that quickly, the hard part is
               usually knowing which accounts deserve the effort…”
             </p>
           </div>

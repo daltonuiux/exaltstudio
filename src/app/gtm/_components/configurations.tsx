@@ -4,7 +4,7 @@ import { useState } from "react";
 
 const DIMENSIONS = ["Ideal customer", "Market & competitors", "Buying signals", "Qualification rules", "Existing stack", "Sales process", "What the team receives"] as const;
 
-/** Three illustrative businesses — each with a different system. */
+/** Three illustrative businesses: each with a different system. */
 const SYSTEMS = [
   {
     name: "B2B SaaS",

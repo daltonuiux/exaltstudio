@@ -5,7 +5,7 @@ import { HeroArt } from "./hero-art";
 export const CTA = "Discuss your revenue engine";
 export const wrap = "mx-auto max-w-[1440px] px-6 md:pr-12 md:pl-[12%]";
 
-/** Geist Mono, uppercase, 11px — every small label. */
+/** Geist Mono, uppercase, 11px: every small label. */
 export function Label({ children, className = "", as: Tag = "p" }: { children: React.ReactNode; className?: string; as?: "p" | "span" | "h2" | "dt" }) {
   return <Tag className={`${mono.className} text-[11px] tracking-[0.08em] text-white/45 uppercase ${className}`}>{children}</Tag>;
 }
@@ -60,7 +60,7 @@ export function Hero({
             ))}
           </Display>
           <p className="xl-fade mt-10 max-w-[46ch] text-[17px] leading-[1.6] text-white/60" style={{ ["--d" as string]: "500ms" }}>
-            We build a prospecting system around how your business sells — finding the right companies, spotting
+            We build a prospecting system around how your business sells, finding the right companies, spotting
             buying signals and delivering qualified opportunities into your CRM.
           </p>
           <div className="xl-fade mt-10" style={{ ["--d" as string]: "700ms" }}>
