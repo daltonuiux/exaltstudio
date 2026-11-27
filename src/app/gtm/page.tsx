@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 /** Which hero background leads the page (0 = signal grid; see hero-art.tsx). */
 const HERO_VARIANT = 0;
 
-const HEADLINE = { lead: "A custom\nprospecting system,", dim: "built for your business." };
+const HEADLINE = { lead: "A custom\nprospecting system,", dim: "built for your business" };
 
 const process = [
   ["Audit & Blueprint", "We map your ICP, sales process and stack, and design the system."],
@@ -82,7 +82,7 @@ export default function GtmPage() {
         <section aria-labelledby="d01-how" className="py-28 md:py-36">
           <div className={wrap}>
             <Head label="What we build" id="d01-how">
-              From first signal to a <span className="text-white/40">qualified conversation.</span>
+              From first signal to a <span className="text-white/40">qualified conversation</span>
             </Head>
             <div className="mt-16">
               <SystemFlow />
@@ -93,7 +93,7 @@ export default function GtmPage() {
         <section aria-labelledby="d01-bespoke" className="border-t border-white/[0.07] py-28 md:py-36">
           <div className={wrap}>
             <Head label="Built around you" id="d01-bespoke">
-              Not another tool. <span className="text-white/40">A system built the way you sell.</span>
+              Not another tool. <span className="text-white/40">A system built the way you sell</span>
             </Head>
             <div className="mt-16 md:ml-[25%]">
               <Configurations />
@@ -103,7 +103,7 @@ export default function GtmPage() {
 
         <section aria-labelledby="d01-process" className={`${wrap} border-t border-white/[0.07] py-28 md:py-36`}>
           <Head label="Process" id="d01-process">
-            Three steps. <span className="text-white/40">One team.</span>
+            Three steps. <span className="text-white/40">One team</span>
           </Head>
           <ol className="mt-16 grid gap-px border-t border-white/10 md:ml-[25%] md:grid-cols-3">
             {process.map(([t, b], i) => (
@@ -139,7 +139,7 @@ export default function GtmPage() {
 
         <section id="contact" aria-labelledby="d01-cta" className={`${wrap} flex min-h-[70svh] flex-col justify-center border-t border-white/[0.07] py-28`}>
           <Display id="d01-cta" className="max-w-[18ch] text-[clamp(2.4rem,5.4vw,5.5rem)] leading-[1]">
-            Let’s build a smarter way to find <span className="text-white/40">your next customers.</span>
+            Let’s build a smarter way to find <span className="text-white/40">your next customers</span>
           </Display>
           <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4">
             <PrimaryButton />
