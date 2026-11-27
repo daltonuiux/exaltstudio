@@ -16,11 +16,17 @@ import "./gtm.css";
  * Deliberately isolated: not linked from the main site, not in the sitemap,
  * and not indexed while it's under review.
  */
+const TITLE = "Exalt Studio | Bespoke revenue intelligence systems";
+const DESCRIPTION =
+  "We design, build and implement a custom prospecting system around how your business sells, finding the right companies, spotting buying signals and delivering qualified opportunities into your CRM.";
+
 export const metadata: Metadata = {
-  title: { absolute: "Exalt Studio | Bespoke revenue intelligence systems" },
-  description:
-    "We design, build and implement a custom prospecting system around how your business sells, finding the right companies, spotting buying signals and delivering qualified opportunities into your CRM.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   alternates: { canonical: "/gtm" },
+  // Override the site-wide share tags, which describe the design studio.
+  openGraph: { title: TITLE, description: DESCRIPTION, url: "/gtm", type: "website", images: [{ url: "/exalt-social-card-v2.jpg", type: "image/jpeg" }] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/exalt-social-card-v2.jpg"] },
   robots: { index: false, follow: false },
 };
 
