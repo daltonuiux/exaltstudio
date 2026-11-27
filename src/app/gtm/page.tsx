@@ -43,10 +43,10 @@ const process = [
 
 const integrations = ["HubSpot", "Clay", "Instantly", "Smartlead", "lemlist", "HeyReach", "Expandi"];
 
-function Head({ n, label, id, children }: { n: string; label: string; id: string; children: React.ReactNode }) {
+function Head({ label, id, children }: { label: string; id: string; children: React.ReactNode }) {
   return (
     <div className="grid gap-6 md:grid-cols-12">
-      <Label className="md:col-span-3 md:pt-3">{n} / {label}</Label>
+      <Label className="md:col-span-3 md:pt-3">{label}</Label>
       <Display id={id} className="text-[clamp(2rem,3.8vw,3.6rem)] md:col-span-9">{children}</Display>
     </div>
   );
@@ -81,7 +81,7 @@ export default function GtmPage() {
 
         <section aria-labelledby="d01-how" className="py-28 md:py-36">
           <div className={wrap}>
-            <Head n="01" label="What we build" id="d01-how">
+            <Head label="What we build" id="d01-how">
               From first signal to a <span className="text-white/40">qualified conversation.</span>
             </Head>
             <div className="mt-16">
@@ -92,7 +92,7 @@ export default function GtmPage() {
 
         <section aria-labelledby="d01-bespoke" className="border-t border-white/[0.07] py-28 md:py-36">
           <div className={wrap}>
-            <Head n="02" label="Built around you" id="d01-bespoke">
+            <Head label="Built around you" id="d01-bespoke">
               Not another tool. <span className="text-white/40">A system built the way you sell.</span>
             </Head>
             <div className="mt-16 md:ml-[25%]">
@@ -102,7 +102,7 @@ export default function GtmPage() {
         </section>
 
         <section aria-labelledby="d01-process" className={`${wrap} border-t border-white/[0.07] py-28 md:py-36`}>
-          <Head n="03" label="Process" id="d01-process">
+          <Head label="Process" id="d01-process">
             Three steps. <span className="text-white/40">One team.</span>
           </Head>
           <ol className="mt-16 grid gap-px border-t border-white/10 md:ml-[25%] md:grid-cols-3">

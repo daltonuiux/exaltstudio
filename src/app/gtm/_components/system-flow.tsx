@@ -184,7 +184,6 @@ export function SystemFlow() {
             <Panel step={step} />
           </div>
         </div>
-        <p className={`${mono} mt-3 text-white/30`}>Illustrative example · fictional company</p>
       </div>
     </div>
   );

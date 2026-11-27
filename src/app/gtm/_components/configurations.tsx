@@ -77,7 +77,6 @@ export function Configurations() {
           </div>
         ))}
       </dl>
-      <p className={`${mono} mt-4 text-white/30`}>Illustrative configurations</p>
     </div>
   );
 }
