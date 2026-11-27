@@ -1,0 +1,21 @@
+/* Motion for the /gtm page only. Mirrors the reduced-motion rules globally. */
+[data-rise] {
+  transition:
+    opacity 900ms cubic-bezier(0.2, 0.7, 0.1, 1) var(--rise-delay, 0ms),
+    transform 1100ms cubic-bezier(0.2, 0.7, 0.1, 1) var(--rise-delay, 0ms);
+}
+[data-rise="up"][data-state="hidden"] { opacity: 0; transform: translateY(28px); }
+
+.xl-line { display: block; overflow: hidden; padding-bottom: 0.06em; margin-bottom: -0.06em; }
+.xl-line > span { display: block; animation: xl-up 1100ms cubic-bezier(0.2, 0.7, 0.1, 1) both; animation-delay: calc(var(--i, 0) * 90ms + 120ms); }
+@keyframes xl-up { from { transform: translateY(105%); } to { transform: none; } }
+
+.xl-fade { animation: xl-fade 1200ms ease-out both; animation-delay: var(--d, 400ms); }
+@keyframes xl-fade { from { opacity: 0; } to { opacity: 1; } }
+
+@keyframes xl-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-rise] { opacity: 1 !important; transform: none !important; }
+  .xl-line > span, .xl-fade { animation: none !important; }
+}
