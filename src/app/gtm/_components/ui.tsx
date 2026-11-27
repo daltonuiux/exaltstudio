@@ -3,7 +3,7 @@ import { mono, pixel } from "./fonts";
 import { HeroArt } from "./hero-art";
 
 export const CTA = "Discuss your revenue engine";
-export const wrap = "mx-auto max-w-[1440px] pl-12 pr-6 md:pl-[12%] md:pr-12";
+export const wrap = "mx-auto max-w-[1440px] px-6 md:pr-12 md:pl-[12%]";
 
 /** Geist Mono, uppercase, 11px — every small label. */
 export function Label({ children, className = "", as: Tag = "p" }: { children: React.ReactNode; className?: string; as?: "p" | "span" | "h2" | "dt" }) {
