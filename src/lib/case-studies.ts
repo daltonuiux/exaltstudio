@@ -69,13 +69,21 @@ const screenshots = (folder: string): readonly CaseStudyImage[] =>
   }));
 
 
-/** Order per Luke: Voren, Meshed, Onefin, Perlon AI, LegalOS, Scout, Openlane. Also the order of the index and of Related projects. */
+/**
+ * Order per Luke: Voren, Meshed, Onefin, Perlon AI, LegalOS, Scout, Openlane. Also the order of the index and of Related projects.
+ *
+ * Client milestones in tags and results were researched in Dec 2026 from
+ * public sources (SEC filings, Companies House, press, the clients' own sites).
+ * Every figure is in US dollars, converted at the rate on the date of the round:
+ * Meshed's £950k pre-seed (Aug 2025, ~1.35) is $1.3m; Onefin's SEK 21M round
+ * (May 2025, ~9.6) is $2.2m.
+ */
 export const caseStudies: readonly CaseStudy[] = [
   {
     slug: "voren",
     client: "Voren",
     headline: "A complex trading product, redesigned in eight weeks",
-    tags: ["UI Design", "UX Strategy", "Design System"],
+    tags: ["UI Design", "Design System", "300K+ launch audience"],
     logo: { name: "Voren", src: "/images/logos/voren-dark.svg", width: 119, height: 28 },
     images: screenshots("voren"),
     page: {
@@ -106,14 +114,14 @@ export const caseStudies: readonly CaseStudy[] = [
         },
       ],
       result:
-        "We delivered a cohesive product experience across the builder, testing tools and onboarding, supported by a design system for light and dark modes in **eight weeks**, ahead of Voren’s public launch.",
+        "We delivered a cohesive product experience across the builder, testing tools and onboarding, supported by a design system for light and dark modes in **eight weeks**, ahead of Voren’s public launch. Voren is now live with paid plans and promoted to the **306,000** subscribers of founder Matt Donlevey’s Photon Trading YouTube channel.",
     },
   },
   {
     slug: "meshed",
     client: "Meshed",
     headline: "Turning an insurance proposition into an investor-ready product",
-    tags: ["UI Design", "UX Strategy", "Raised $1.2mil"],
+    tags: ["UI Design", "UX Strategy", "Raised $1.3mil"],
     logo: { name: "Meshed", src: "/images/logos/meshed-dark.svg", width: 166.75, height: 28 },
     images: screenshots("meshed"),
     page: {
@@ -139,21 +147,21 @@ export const caseStudies: readonly CaseStudy[] = [
         },
       ],
       result:
-        "A complete MVP design that helped Meshed bring its product to market. Meshed went on to raise **$1.2m**.",
+        "A complete MVP design that helped Meshed bring its product to market. Meshed went on to raise an oversubscribed **$1.3m** pre-seed led by Haatch and backed by Aviva, and was named in the **Startups 100** and TechRound’s **Fintech 50** for 2026.",
     },
   },
   {
     slug: "onefin",
     client: "Onefin",
     headline: "Creating a product system that makes enterprise finance easier to use and build",
-    tags: ["UI Design", "UX Strategy", "Design System"],
+    tags: ["UI Design", "Design System", "Raised $2.2mil"],
     logo: { name: "Onefin", src: "/images/logos/onefin-dark.svg", width: 126, height: 28 },
     images: screenshots("onefin"),
     page: {
       draft: false,
       headline: "Making complex financial workflows feel simple",
       summary:
-        "We worked with Onefin to improve the product experience, making it easier for users to enter and manage business information, and built a design system their developers could use to ship new UI efficiently.",
+        "We worked with Onefin, a treasury platform for real estate groups, to improve the product experience, making it easier for users to enter and manage business information, and built a design system their developers could use to ship new UI efficiently.",
       meta: {
         client: "Onefin",
         industry: "Fintech",
@@ -176,14 +184,14 @@ export const caseStudies: readonly CaseStudy[] = [
         },
       ],
       result:
-        "A more considered product experience that makes a complex part of Onefin’s workflow easier to complete, and a design system that lets their team keep building.",
+        "A more considered product experience that makes a complex part of Onefin’s workflow easier to complete, and a design system that lets their team keep building. Today Onefin serves around **70 corporate groups**, including Balder, Fabege and Pandox. It has raised **$2.2m** from People Ventures and acquired the Swedish debt-management platform Nordkap.",
     },
   },
   {
     slug: "perlon-ai",
     client: "Perlon AI",
     headline: "Making an AI sales platform easier to understand, adopt and grow",
-    tags: ["UI Design", "UX Strategy", "Raised $1.1mil"],
+    tags: ["UI Design", "UX Strategy", "Raised $1mil"],
     logo: { name: "Perlon AI", src: "/images/logos/perlon-ai-dark.svg", width: 123.85, height: 28 },
     images: screenshots("perlon-ai"),
     page: {
@@ -209,14 +217,14 @@ export const caseStudies: readonly CaseStudy[] = [
         },
       ],
       result:
-        "A more cohesive product experience, built to support Perlon’s next stage of growth.",
+        "A more cohesive product experience, built to support Perlon’s next stage of growth. Backed by Haatch, Perlon has raised **$1m** and counts Revolut and Kleene.ai among its customers, with Kleene.ai seeing a **3x** higher meeting-booked rate than with HubSpot.",
     },
   },
   {
     slug: "legalos",
     client: "LegalOS",
     headline: "A new identity and product experience for AI-native immigration",
-    tags: ["Brand Identity", "UI Design", "Design System"],
+    tags: ["Brand Identity", "UI Design", "Backed by YC & Robinhood"],
     logo: { name: "LegalOS", src: "/images/logos/legalos-dark.svg", width: 153, height: 28 },
     images: screenshots("legalos"),
     page: {
@@ -243,7 +251,7 @@ export const caseStudies: readonly CaseStudy[] = [
         },
       ],
       result:
-        "A cohesive brand and refreshed product experience, delivered in four weeks for a YC-backed team building a new kind of immigration service.",
+        "A cohesive brand and refreshed product experience, delivered in four weeks for a YC-backed team building a new kind of immigration service. LegalOS, now also backed by Robinhood Ventures, is trusted by more than **75 YC companies**, and its public launch drew over **1.1 million** views.",
     },
   },
   {
@@ -277,14 +285,14 @@ export const caseStudies: readonly CaseStudy[] = [
         },
       ],
       result:
-        "A long-term design partnership that helped Scout keep improving its product while building new capabilities.",
+        "A long-term design partnership that helped Scout keep improving its product while building new capabilities. Backed by **$10.6m** from Drive Capital, Scout is now trusted by more than **1,000** organisations, including Dagster, Modal and Statsig (since acquired by OpenAI).",
     },
   },
   {
     slug: "openlane",
     client: "Openlane",
     headline: "A more refined product for complex compliance work",
-    tags: ["UI Design", "UX Strategy", "Design System"],
+    tags: ["UI Design", "Design System", "SOC 2 Type II"],
     // A PNG (1123x272, transparent), not an SVG: it's the only version we have.
     // It is deliberately NOT in logos.ts's clientLogos, so it stays out of the
     // hero logo carousel, which needs an SVG to render properly.
@@ -318,7 +326,7 @@ export const caseStudies: readonly CaseStudy[] = [
         },
       ],
       result:
-        "A transformed product interface and an ongoing design partnership that helped Openlane improve existing workflows, introduce new features and present the platform more clearly to prospective customers.",
+        "A transformed product interface and an ongoing design partnership that helped Openlane improve existing workflows, introduce new features and present the platform more clearly to prospective customers. Openlane has since completed its first **SOC 2 Type II** audit, joined Docker and Sourcegraph as an official OpenFGA adopter, and counts Collective[i] and NomuPay among its customers.",
     },
   },
 ];
