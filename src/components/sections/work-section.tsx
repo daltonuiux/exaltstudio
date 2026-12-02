@@ -36,34 +36,50 @@ function CaseStudyCard({ study }: { study: CaseStudy }) {
           </ul>
         </div>
 
-        {/* White pill with a hairline stroke matching the badges above
-            (border-foreground/12), so it sits on the card's grey ground
-            instead of floating. Hover: the chevron eases 2px right (the
-            stroke deliberately stays put). Only transform changes, at the
-            same 200ms the rest of the site's hovers use. */}
-        <Button
-          href={`/case-studies/${study.slug}`}
-          variant="inverse"
-          className="group self-start gap-1 border border-foreground/12 pr-3"
-        >
-          View case study
-          <svg
-            aria-hidden
-            width="16"
-            height="16"
-            viewBox="0 0 16 16"
-            fill="none"
-            className="transition-transform duration-200 ease-out group-hover:translate-x-0.5 motion-reduce:transition-none"
+        <div className="flex flex-col gap-8">
+          {/* Two proof points from the case study's result, filling the
+              space above the button. dt comes before dd for screen readers;
+              flex-col-reverse puts the figure on top visually. */}
+          <dl className="grid grid-cols-2 gap-6 border-t border-foreground/12 pt-6">
+            {study.stats.map((stat) => (
+              <div key={stat.label} className="flex flex-col-reverse gap-1">
+                <dt className="text-sm text-pretty text-foreground/66">{stat.label}</dt>
+                <dd className="text-3xl font-semibold tracking-[-0.03em] text-foreground">
+                  {stat.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+
+          {/* White pill with a hairline stroke matching the badges above
+              (border-foreground/12), so it sits on the card's grey ground
+              instead of floating. Hover: the chevron eases 2px right (the
+              stroke deliberately stays put). Only transform changes, at the
+              same 200ms the rest of the site's hovers use. */}
+          <Button
+            href={`/case-studies/${study.slug}`}
+            variant="inverse"
+            className="group self-start gap-1 border border-foreground/12 pr-3"
           >
-            <path
-              d="M6.5 4 10.5 8 6.5 12"
-              stroke="currentColor"
-              strokeWidth="1.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
-        </Button>
+            View case study
+            <svg
+              aria-hidden
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              className="transition-transform duration-200 ease-out group-hover:translate-x-0.5 motion-reduce:transition-none"
+            >
+              <path
+                d="M6.5 4 10.5 8 6.5 12"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
+          </Button>
+        </div>
       </div>
 
       {/* self-center: the text column can now be taller than the image (it

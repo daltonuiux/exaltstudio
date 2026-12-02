@@ -43,12 +43,20 @@ export type CaseStudyPage = {
   readonly result: string;
 };
 
+/** A headline figure on the home-page card: a short value and what it measures. */
+export type CaseStudyStat = {
+  readonly value: string;
+  readonly label: string;
+};
+
 export type CaseStudy = {
   readonly slug: string;
   readonly client: string;
   /** Card headline, and the page's h1. */
   readonly headline: string;
   readonly tags: readonly string[];
+  /** Two proof points shown on the home-page card, drawn from the result copy. */
+  readonly stats: readonly [CaseStudyStat, CaseStudyStat];
   /**
    * Client wordmark — the `-dark` SVGs, not the white-fill ones SocialProof's
    * marquee uses (those are exported for the dark hero and would disappear
@@ -81,6 +89,10 @@ const screenshots = (folder: string): readonly CaseStudyImage[] =>
 export const caseStudies: readonly CaseStudy[] = [
   {
     slug: "voren",
+    stats: [
+      { value: "8 weeks", label: "Full redesign, ahead of launch" },
+      { value: "306K", label: "Launch audience on YouTube" },
+    ],
     client: "Voren",
     headline: "A complex trading product, redesigned in eight weeks",
     tags: ["UI Design", "Design System", "300K+ launch audience"],
@@ -119,6 +131,10 @@ export const caseStudies: readonly CaseStudy[] = [
   },
   {
     slug: "meshed",
+    stats: [
+      { value: "$1.3m", label: "Oversubscribed pre-seed" },
+      { value: "Top 100", label: "Startups 100, 2026" },
+    ],
     client: "Meshed",
     headline: "Turning an insurance proposition into an investor-ready product",
     tags: ["UI Design", "UX Strategy", "Raised $1.3mil"],
@@ -152,6 +168,10 @@ export const caseStudies: readonly CaseStudy[] = [
   },
   {
     slug: "onefin",
+    stats: [
+      { value: "~70", label: "Corporate groups as customers" },
+      { value: "$2.2m", label: "Raised from People Ventures" },
+    ],
     client: "Onefin",
     headline: "Creating a product system that makes enterprise finance easier to use and build",
     tags: ["UI Design", "Design System", "Raised $2.2mil"],
@@ -189,6 +209,10 @@ export const caseStudies: readonly CaseStudy[] = [
   },
   {
     slug: "perlon-ai",
+    stats: [
+      { value: "$1m", label: "Raised, backed by Haatch" },
+      { value: "3x", label: "Kleene.ai’s meeting rate vs HubSpot" },
+    ],
     client: "Perlon AI",
     headline: "Making an AI sales platform easier to understand, adopt and grow",
     tags: ["UI Design", "UX Strategy", "Raised $1mil"],
@@ -222,6 +246,10 @@ export const caseStudies: readonly CaseStudy[] = [
   },
   {
     slug: "legalos",
+    stats: [
+      { value: "75+", label: "YC companies as customers" },
+      { value: "1.1M", label: "Views on its public launch" },
+    ],
     client: "LegalOS",
     headline: "A new identity and product experience for AI-native immigration",
     tags: ["Brand Identity", "UI Design", "Backed by YC & Robinhood"],
@@ -256,6 +284,10 @@ export const caseStudies: readonly CaseStudy[] = [
   },
   {
     slug: "scout",
+    stats: [
+      { value: "1,000+", label: "Organisations using Scout" },
+      { value: "$10.6m", label: "Raised from Drive Capital" },
+    ],
     client: "Scout",
     headline: "Helping an AI automation platform scale without overwhelming its users",
     tags: ["UI Design", "UX Strategy", "Raised $10.6mil"],
@@ -290,6 +322,10 @@ export const caseStudies: readonly CaseStudy[] = [
   },
   {
     slug: "openlane",
+    stats: [
+      { value: "SOC 2", label: "Type II audit completed" },
+      { value: "6+ months", label: "Embedded design partnership" },
+    ],
     client: "Openlane",
     headline: "A more refined product for complex compliance work",
     tags: ["UI Design", "Design System", "SOC 2 Type II"],
