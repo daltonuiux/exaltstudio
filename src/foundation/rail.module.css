@@ -1,0 +1,112 @@
+/* Scoped to S01 Index rail. Nothing here is global. */
+
+.root {
+  --bg: #0a0a0a;
+  --line: #1f1f1f;
+  --line-2: #2a2a2a;
+  --fg: #ededed;
+  --fg-2: #a1a1a1;
+  --fg-3: #6f6f6f;
+
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-s01-sans), ui-sans-serif, system-ui, sans-serif;
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+.root ::selection {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+.root :focus-visible {
+  outline: 1px solid var(--fg);
+  outline-offset: 3px;
+}
+
+.mono {
+  font-family:
+    var(--font-s01-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+/* Logo SVGs ship white: dim them, never invert. */
+.logo {
+  opacity: 0.6;
+  transition: opacity 200ms ease;
+}
+.logo:hover {
+  opacity: 0.9;
+}
+
+/* The rail's active marker: a 12px line that glides between items. */
+.marker {
+  transition: transform 220ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.shot {
+  transition: opacity 300ms ease;
+}
+.shotLink:hover .shot {
+  opacity: 0.86;
+}
+
+/* FAQ: native details with a drawn plus that becomes a minus. */
+.faq summary {
+  list-style: none;
+}
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+.plus {
+  position: relative;
+  width: 11px;
+  height: 11px;
+  flex: none;
+}
+.plus::before,
+.plus::after {
+  content: "";
+  position: absolute;
+  inset: 5px 0 auto 0;
+  height: 1px;
+  background: var(--fg-2);
+  transition: transform 200ms ease;
+}
+.plus::after {
+  transform: rotate(90deg);
+}
+.faq[open] .plus::after {
+  transform: rotate(0deg);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 800ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.rise2 {
+  animation: rise 800ms 120ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marker,
+  .logo,
+  .shot,
+  .plus::before,
+  .plus::after {
+    transition: none;
+  }
+  .rise,
+  .rise2 {
+    animation: none;
+  }
+}

@@ -21,6 +21,9 @@ export function SmoothScroll() {
   const lenisRef = useRef<LenisType | null>(null);
   const pathname = usePathname();
   const previousPathname = useRef(pathname);
+  // /foundation has its own scroll-linked sidebar and pinned gallery, and
+  // eases its own section jumps; Lenis on top of those double-eases them.
+  const enabled = !pathname.startsWith("/foundation");
 
   // Land at the top of every new page. Next resets scroll on navigation
   // itself, but Lenis keeps its own target: click a link while the page is
@@ -41,6 +44,7 @@ export function SmoothScroll() {
   }, [pathname]);
 
   useEffect(() => {
+    if (!enabled) return;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
     let lenis: LenisType | null = null;
     let disposed = false;
@@ -88,7 +92,7 @@ export function SmoothScroll() {
       reduced.removeEventListener("change", apply);
       stop();
     };
-  }, []);
+  }, [enabled]);
 
   return null;
 }
