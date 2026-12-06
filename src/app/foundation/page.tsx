@@ -25,7 +25,6 @@ const overrides = `@layer base {
   :root { color-scheme: dark; scroll-padding-top: 0; }
   html, body { background-color: #0a0a0a; }
   #site-root :focus-visible { border-radius: 0; }
-  #site-root :is(h1, h2, h3, h4) { text-wrap: wrap; }
 }`;
 
 export default function FoundationPage() {

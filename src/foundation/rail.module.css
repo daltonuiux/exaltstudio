@@ -25,6 +25,16 @@
   outline-offset: 3px;
 }
 
+/* No single-word last lines. Headings balance their lines (which rules out a
+   lone last word); longer quotes use `pretty`, falling back to `balance`. */
+.root :is(h1, h2, h3, h4, h5, h6) {
+  text-wrap: balance;
+}
+.root blockquote {
+  text-wrap: balance;
+  text-wrap: pretty;
+}
+
 .mono {
   font-family:
     var(--font-s01-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
