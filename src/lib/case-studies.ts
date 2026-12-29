@@ -248,7 +248,7 @@ export const caseStudies: readonly CaseStudy[] = [
     slug: "legalos",
     stats: [
       { value: "75+", label: "YC companies as customers" },
-      { value: "1.1M", label: "Views on its public launch" },
+      { value: "1.6M", label: "Views on its public launch" },
     ],
     client: "LegalOS",
     headline: "A new identity and product experience for AI-native immigration",
@@ -279,7 +279,7 @@ export const caseStudies: readonly CaseStudy[] = [
         },
       ],
       result:
-        "A cohesive brand and refreshed product experience, delivered in four weeks for a YC-backed team building a new kind of immigration service. LegalOS, now also backed by Robinhood Ventures, is trusted by more than **75 YC companies**, and its public launch drew over **1.1 million** views.",
+        "A cohesive brand and refreshed product experience, delivered in four weeks for a YC-backed team building a new kind of immigration service. LegalOS, now also backed by Robinhood Ventures, is trusted by more than **75 YC companies**, and its public launch drew over **1.6 million** views.",
     },
   },
   {
